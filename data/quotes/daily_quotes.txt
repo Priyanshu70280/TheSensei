@@ -2120,3 +2120,4 @@
 [2026-12-03 18:21:46] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-03 19:31:21] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
 [2026-12-03 20:44:07] The only way to learn a new programming language is by writing programs in it. - Dennis Ritchie
+[2026-12-03 21:37:19] It's not a bug – it's an undocumented feature. - Anonymous
