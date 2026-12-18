@@ -2192,3 +2192,4 @@
 [2026-12-17 15:21:17] The best way to predict the future is to implement it. - Alan Kay
 [2026-12-17 17:53:21] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
 [2026-12-17 22:07:18] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
+[2026-12-18 05:24:57] Make it work, make it right, make it fast. - Kent Beck
