@@ -2265,3 +2265,4 @@
 [2027-01-01 21:27:13] It's not a bug – it's an undocumented feature. - Anonymous
 [2027-01-02 02:45:48] It's not a bug – it's an undocumented feature. - Anonymous
 [2027-01-02 07:27:32] Sometimes it pays to stay in bed on Monday, rather than spending the rest of the week debugging Monday's code. - Dan Salomon
+[2027-01-02 10:39:59] The most damaging phrase in the language is 'We've always done it this way!' - Grace Hopper
